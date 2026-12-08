@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.library'
+    alias(libs.plugins.ksp)
+}
+
+android {
+    namespace 'com.rajesh.carapp.shared'
+    compileSdk 37
+
+    defaultConfig {
+        minSdk 33
+        targetSdk 37
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation libs.androidx.app
+    implementation libs.androidx.room.runtime
+    implementation libs.androidx.room.ktx
+    api libs.androidx.lifecycle.viewmodel.ktx
+    implementation libs.androidx.lifecycle.runtime.ktx
+    api libs.kotlinx.coroutines.core
+    implementation libs.koin.android
+    ksp libs.androidx.room.compiler
+}

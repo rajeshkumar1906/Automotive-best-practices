@@ -1,0 +1,9 @@
+com.rajesh.carapp.shared-pngs-0 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\build\generated\res\pngs\debug
+com.rajesh.carapp.shared-updated_navigation_xml-1 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\build\generated\updated_navigation_xml\debug
+com.rajesh.carapp.shared-mergeDebugResources-2 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.rajesh.carapp.shared-mergeDebugResources-3 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.rajesh.carapp.shared-debug-4 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\build\intermediates\merged_res\debug\mergeDebugResources
+com.rajesh.carapp.shared-debug-5 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\build\intermediates\packaged_res\debug\packageDebugResources
+com.rajesh.carapp.shared-debug-6 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\src\debug\res
+com.rajesh.carapp.shared-main-7 C:\Users\Admin\AndroidStudioProjects\CarApp\shared\src\main\res
+gradleHome-0 C:\Users\Admin\.gradle
